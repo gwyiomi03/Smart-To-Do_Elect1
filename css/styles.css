@@ -89,7 +89,7 @@ dialog input,dialog textarea,dialog select{width:100%;margin-top:4px;padding:8px
 .btns{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
 @media(max-width:760px){.shell{grid-template-columns:1fr}.side{flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px}.brand{margin:0}.ws{display:none}nav{flex-direction:row;flex-wrap:wrap}.chip{margin:0}main{padding:18px 14px}.btns3{grid-template-columns:1fr}}
 
-/* ===== v3: full-screen layout, welcome screen, toggle switch ===== */
+
 html,body{height:100%}
 .shell{height:100vh}
 .side{overflow:hidden}
@@ -131,7 +131,7 @@ main{max-width:none;height:100vh;overflow:hidden;padding:20px 28px;gap:14px;min-
 }
 .none button{margin:4px}
 
-/* ===== v4: sort dropdown, centered empty state, confirm dialog, toasts ===== */
+
 .sortbox{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:.85rem}
 .sel,.msel{appearance:none;-webkit-appearance:none;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:9px;padding:7px 32px 7px 12px;background:#fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7a74' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>") no-repeat right 11px center/12px}
 .sel:hover,.msel:hover{border-color:#9fb8a8}
