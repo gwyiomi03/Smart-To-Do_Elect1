@@ -1,25 +1,32 @@
-# TaskFlow (Smart To-Do List)
+# TaskFlow — Smart To-Do List
 
-A single-page prototype with two planning profiles (Structured Planner, Flexible Planner) and rules-based suggestions the user can Accept, Reject, or Modify.
+## Group Members
+- Gwynette Galleros
+- Mariel Laplap
+- Yasser Tomawis
+- Johanie Abulkhair
+- Arjay Libutan
 
-## Run
-Open `index.html` in a browser. No build step, no dependencies. Data is saved in `localStorage`.
+## Project Overview
 
-## Structure
-```
-smart-todo/
-├── index.html           layout, sidebar, add/edit dialog
-├── css/styles.css       styling
-├── js/app.js            state, recommendation rules, views
-├── docs/
-│   ├── user-modeling.md user types + feature justification
-│   └── test-plan.md     testing script + observation table
+TaskFlow is a personalized smart to-do list application designed to help users manage their tasks according to their individual planning styles. It uses user modeling and rule-based recommendations to provide personalized assistance while maintaining user autonomy.
+
+The application supports two distinct user profiles: **Structured Planner** and **Flexible Planner**, each with different recommendation strategies, task organization, and reminders.
+
+## Live Demo
+Access the application here:
+[Launch TaskFlow](https://gwyiomi03.github.io/Smart-To-Do_Elect1/)
+
+
+## Project Structure
+
+```text
+Smart-To-Do_Elect1/
+├── index.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── app.js
 └── README.md
 ```
 
-## Demo
-1. Choose a profile, then click "Add sample tasks".
-2. Structured Planner: suggestion is "Finish Thesis Chapter 3" (due tomorrow, high priority).
-3. Switch Profile to Flexible Planner, enter 20 minutes: suggestion is "Organize school files" (15 min).
-4. Try Accept, Reject (task stays pending), Modify (pick any task), and the "..." menu (Edit, Work on this next, Delete).
-5. Complete tasks, then open Report.
